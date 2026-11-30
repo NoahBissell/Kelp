@@ -70,8 +70,8 @@ Material:
     - _EnableFogOnTransparent: 1
     - _ExcludeFromTUAndAA: 0
     - _Float: 0.03
-    - _Leaf_amp: 0.05
-    - _Leaf_noise_scale: 19.6
+    - _Leaf_amp: 0.02
+    - _Leaf_noise_scale: 8.05
     - _Mag: -0.0005
     - _MaterialID: 6
     - _MaterialTypeMask: 2
@@ -92,7 +92,7 @@ Material:
     - _Speed: 0.02
     - _SrcBlend: 1
     - _Stalk_amp: 0.05
-    - _Stalk_noise_scale: 2.99
+    - _Stalk_noise_scale: 0
     - _StencilRef: 0
     - _StencilRefDepth: 8
     - _StencilRefDistortionVec: 4

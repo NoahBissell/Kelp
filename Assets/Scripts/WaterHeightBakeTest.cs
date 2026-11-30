@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.Rendering.HighDefinition;
 
@@ -65,5 +66,10 @@ public class WaterHeightBakeTest : MonoBehaviour
             1);
 
         Shader.SetGlobalTexture("_WaterHeightTex", target);
+    }
+
+    private void OnDestroy()
+    {
+        target.Release();
     }
 }
